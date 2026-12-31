@@ -41,7 +41,7 @@ export default function Wallet() {
         <p className="text-3xl font-bold">{naira(data.balance)}</p>
 
         {/* <button onClick={topUp} className="mt-4 rounded-lg bg-slate-900 px-4 py-2 text-white">
-  Top up ₦1,000
+  Top up ₦1,0000
 </button> */}
 
 <form
