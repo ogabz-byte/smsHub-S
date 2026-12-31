@@ -10,11 +10,12 @@ import ForgotPassword from "./pages/auth/ForgotPassword";
 import ResetPassword from "./pages/auth/ResetPassword";
 import Dashboard from "./pages/user/Dashboard";
 import Contacts from "./pages/user/Contacts";
-import Wallet from "./pages/user/Wallet";
+
 import Campaigns from "./pages/user/Campaigns";
 import CampaignDetails from "./pages/user/CampaignDetails";
 import AdminDashboard from "./pages/admin/AdminDashboard";
 import Queues from "./pages/admin/Queues";
+import Wallet from "./pages/user/Wallet";
 
 export default function App() {
   const { session } = useAuth();
